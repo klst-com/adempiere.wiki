@@ -19,7 +19,7 @@ ADempiere entstand 2006 durch einen sog. „Fork“, eine Abspaltung, aus Compie
 ### ADempiere.net und ADempiere.org
 
 2010 führten diverse Streitigkeiten über domain-Rechte dazu, dass es heute mehrere adempiere Projekte gibt
-* [ADempiere.net (en)](https://github.com/adempiere/adempiere#adempiere) : aktuelle Version 3.9.0 vom 1 August 2017 
+* [ADempiere.net (en)](https://github.com/adempiere/adempiere#adempiere) : aktuelle Version 3.9.0 vom August 2017 
 * [ADempiere.org (en)](http://adempiere.org/site/)
 
 ### iDempiere

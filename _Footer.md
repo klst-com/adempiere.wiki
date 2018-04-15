@@ -1,1 +1,1 @@
-[ADempiere](https://klst-com.github.io/adempiere/)
+[ADempiere](https://klst-com.github.io/adempiere/) | [de-mpiere](https://klst-de.github.io/de-mpiere/1.de-mpiere.html)
