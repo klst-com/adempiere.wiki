@@ -1,7 +1,7 @@
 h1. adempiere Administratoren
 
-* die "adempiere repo Administratoren":https://github.com/adempiere/adempiere/graphs/contributors mit Schreibrechten sind "Victor Perez":victor.perez@e-evolution.com und "Yamel Senih":ysenih@erpcya.com
-* weitere Ansprechpartner: "Michael McKay":mckayerp@gmail.com, "Michael Judd":majjudd@gmail.com, "Mario Calderon":mario.calderon@westfalia-it.com, "Susanne Calderon":susanne.de.calderon@westfalia-it.com
+* die "adempiere repo Administratoren":https://github.com/adempiere/adempiere/graphs/contributors mit Schreibrechten sind "Victor Perez":https://github.com/e-Evolution und "Yamel Senih":https://github.com/yamelsenih
+* weitere Ansprechpartner: "Michael McKay":https://github.com/mckayERP, "Michael Judd majjudd@gmail.com":https://github.com/majjudd, "mario.calderon@westfalia-it.com":https://github.com/marcalwestf, "susanne.de.calderon@westfalia-it.com":https://github.com/SusanneCalderon 
 
 h1. LOCAL fork 
 

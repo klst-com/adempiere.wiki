@@ -8,7 +8,7 @@ This is a [fork](https://en.wikipedia.org/wiki/Fork_(software_development)) of [
 ![](images/ADLogos.PNG)
 
 2010 führten diverse Streitigkeiten dazu, dass es heute mehrere Nachfolgeprojekte gibt
-* [ADempiere.net (en)](https://github.com/adempiere/adempiere#adempiere) : aktuelle Version 3.9.0 vom 1 August 2017 
+* [ADempiere.net (en)](https://github.com/adempiere/adempiere#adempiere) : aktuelle Version 3.9.0 vom August 2017 
 * [ADempiere.org (en)](http://adempiere.org/site/)
 * die Abspaltung [IDempiere](https://en.wikipedia.org/wiki/IDempiere) : erste Version 2012, aktuelle Version 5.1 vom Oktober 2017
 * weitere Abspaltungen: [openbravo](https://de.wikipedia.org/wiki/Openbravo), [metasfresh](https://en.wikipedia.org/wiki/Metasfresh)
